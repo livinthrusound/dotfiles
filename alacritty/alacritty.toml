@@ -1,0 +1,15 @@
+# ~/.config/alacritty/alacritty.toml
+
+[general]
+import = ["/Users/tgirvin1/.config/alacritty/themes/gruvbox_dark.toml"]
+
+[terminal]
+shell = { program = "/bin/bash", args = ["--login"] }
+
+[font]
+size = 14.0
+
+[font.normal]
+family = "UbuntuMono Nerd Font"
+style = "Regular"
+
